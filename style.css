@@ -1,0 +1,557 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #1C1B21;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+ul {
+  list-style: none;
+}
+.hero {
+  position: relative;
+  background: url('./img/logo-placeholder.png') center / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(18, 18, 22, 0.3), rgba(18, 18, 22, 1));
+  z-index: 1;
+}
+
+.navbar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 5%;
+  gap: 65px;
+}
+
+
+.navbar-logo-img {
+  width: 223px;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  gap: 56px;
+}
+
+.nav-item {
+
+}
+
+.nav-link {
+  font-weight: 600;
+  font-size: 18px;
+  color: white;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #7A66CC;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 100px 10%;
+}
+
+.hero-subtitle {
+  font-size: 48px;
+  font-weight: 700;
+  color: white;
+}
+
+.hero-title {
+  font-size: 100px;
+  font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 1px #fff;
+  margin-bottom: 50px;
+}
+
+.outline-text {
+  color: transparent;
+  -webkit-text-stroke: 1px #fff;
+}
+
+.audio-player {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 1110px;
+}
+
+.play-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.progress-bar {
+  flex-grow: 1;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.3);
+  position: relative;
+}
+
+.progress {
+  width: 15%;
+  height: 100%;
+  background: #7A66CC;
+}
+
+.time {
+  font-size: 12px;
+  color: white;
+}
+
+.hero-time {
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.news-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: auto;
+  padding: 0 5%;
+  transform: translateY(50%);
+}
+
+.news-card {
+  width: 300px;
+  height: 200px;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.news-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.7;
+}
+
+.card-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  background: rgba(122, 92, 250, 0.8);
+}
+
+.card-info-text {
+  font-size: 13px;
+  font-weight: 500;
+}
+.about-section {
+  padding: 179px 10% 151px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-content {
+  display: flex;
+  gap: 125px;
+  align-items: center;
+}
+.about-text {
+  flex: 1;
+}
+
+.about-description {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.section-title-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.section-title-icon-img {
+  width: auto;
+  height: auto;
+}
+.tags-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.tag-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.tag-icon-img {
+  width: auto;
+  height: auto;
+}
+
+.about-images {
+  flex: 1;
+  position: relative;
+  height: 400px;
+}
+
+.about-img {
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.about-img-back {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 250px;
+}
+
+.about-img-front {
+  position: absolute;
+  left: 50px;
+  top: 50px;
+  width: 250px;
+  z-index: 2;
+}
+.quote-section {
+  display: flex;
+  max-width: 1000px;
+  margin: 80px auto;
+  align-items: center;
+  position: relative;
+}
+
+.quote-box {
+  flex: 1;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 40px;
+  padding-right: 150px;
+  position: relative;
+  z-index: 1;
+}
+
+.quote-text {
+  font-size: 16px;
+  font-style: italic;
+
+  margin-bottom: 20px;
+}
+
+.quote-author {
+  font-size: 14px;
+  font-weight: 600;
+  color: #7A66CC;
+}
+
+.quote-image {
+  position: absolute;
+  right: 50px;
+  z-index: 2;
+  width: 220px;
+  height: 350px;
+}
+
+.quote-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.tracks-section {
+  padding: 80px 10%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tracks-container {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+.track-circle-img {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  border: 10px solid #2a2a35;
+  object-fit: cover;
+  display: block;
+}
+.track-list-area {
+  flex: 1;
+}
+
+.track-list {
+  margin-top: 30px;
+}
+
+.track-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: color 0.2s;
+  cursor: pointer;
+}
+
+.track-number {
+  font-size: 14px;
+  font-weight: 700;
+  color: #7A66CC;
+  margin-right: 15px;
+  min-width: 24px;
+}
+
+.track-name {
+  font-size: 14px;
+}
+
+.follow-me {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.follow-me-label {
+  font-size: 14px;
+
+}
+
+.follow-me-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+
+}
+
+.follow-me-icon {
+  width: auto;
+  height: auto;
+}
+
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 150px;
+  gap: 15px;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.gallery-tall {
+  grid-row: span 2;
+}
+
+.gallery-wide-bottom {
+  grid-column: span 2;
+}
+
+.tours-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 80px 5%;
+}
+
+.nav-arrow {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.tours-grid {
+  display: flex;
+  gap: 20px;
+}
+.tour-card {
+  background: #23232b;
+  border-radius: 12px;
+  width: 280px;
+  overflow: hidden;
+}
+
+.tour-card-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.tour-info {
+  padding: 20px;
+}
+
+.tour-location {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.tour-venue {
+  font-size: 16px;
+  font-weight: 600;
+
+  margin: 10px 0 20px;
+}
+
+.tour-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tour-date {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.btn-tickets {
+  background: #7A66CC;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-tickets:hover {
+  opacity: 0.85;
+}
+
+.footer {
+  text-align: center;
+  padding: 60px 20px 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-logo {
+  margin-bottom: 30px;
+}
+
+.footer-logo-img {
+  width: 120px;
+  display: inline-block;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.info-block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  font-size: 13px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.info-label {
+  font-weight: 700;
+  text-align: right;
+}
+
+.info-value {
+  text-align: left;
+  white-space: nowrap;
+}
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.social-icon {
+  background: rgba(122, 92, 250, 0.2);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.3s;
+}
+
+.social-icon:hover {
+  background: #7A66CC;
+}
+
+.social-icon-img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.footer-copyright {
+  font-size: 10px;
+  opacity: 0.4;
+}
